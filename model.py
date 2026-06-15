@@ -16,7 +16,7 @@ def main():
         project="Waste-DMS",
         name="yolo11n_fixed_training",
         freeze=20,
-        workers=0  # Setting workers=0 is a common fix to avoid process spawning issues on Windows
+        workers=0  
     )
 
 if __name__ == '__main__':

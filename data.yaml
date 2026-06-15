@@ -1,0 +1,23 @@
+<<<<<<< HEAD
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['glass', 'plastic-bottle', 'retort-pouch', 'take-away-containers', 'takeaway-cup', 'tin-and-aluminum-cans', 'trash']
+
+roboflow:
+  workspace: mainul-islam
+  project: uav-waste-detection-fabdc
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mainul-islam/uav-waste-detection-fabdc/dataset/1
+=======
+path: C:/Mim/Antigravity/Machine Learning/data/processed/Unified_Waste_v1
+train: train/images
+val: val/images
+test: test/images
+
+nc: 5
+names: ['bottle', 'plastic_bag', 'can', 'cup', 'other']
+>>>>>>> 2e90c50765044d7d74402d57d3c8a7d3603d246b
